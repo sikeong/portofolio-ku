@@ -1,0 +1,380 @@
+/* ==========================================================================
+   1. RESET & DASAR (Pondasi Utama agar Tampilan Rapi di Semua Device)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa; /* Abu-abu super muda yang bersih */
+    color: #212529;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* Memaksa footer tetap berada di paling bawah halaman */
+    padding-bottom: 30px;
+}
+
+/* ==========================================================================
+   2. NAVBAR (Responsif, teks putih kontras tinggi, tidak patah di HP)
+   ========================================================================== */
+nav {
+    background: cadetblue;
+    padding: 15px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    flex-wrap: wrap; /* Menu otomatis turun rapi jika layar HP terlalu sempit */
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: cadetblue;
+    background: #ffffff;
+}
+
+/* ==========================================================================
+   3. HERO SECTION (Halaman Depan Utama)
+   ========================================================================== */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ffffff;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #6c757d;
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero a {
+    display: inline-block;
+    background: #007bff;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+}
+
+.hero a:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   4. LAYOUT KONTEN UTAMA & TIPOGRAFI
+   ========================================================================== */
+h1, h2, h3, h4 {
+    text-align: center;
+    color: #212529;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    padding: 0 15px;
+}
+
+p {
+    line-height: 1.7;
+    padding: 0 15px;
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 15px auto;
+    color: #495057;
+    font-size: 15px;
+}
+
+/* ==========================================================================
+   5. SKILL BAR (Menyesuaikan lebar layar secara otomatis)
+   ========================================================================== */
+.skill {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.bar {
+    margin: 15px 0;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #495057;
+}
+
+.fill {
+    height: 8px;
+    margin-top: 6px;
+    border-radius: 10px;
+}
+
+.html { width: 80%; background: #e34f26; }
+.css { width: 70%; background: #007bff; }
+.js { width: 20%; background: #f7df1e; }
+
+/* ==========================================================================
+   6. KARTU AKTIVITAS / CARD (Fleksibel di HP agar gambar tidak gepeng)
+   ========================================================================== */
+.card {
+    width: 90%; /* Menggunakan persentase agar mengecil pas di layar HP */
+    max-width: 350px;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid #dee2e6;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Memotong gambar secara proporsional di HP */
+}
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-title {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #6c757d;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   7. ELEGANT CARD (Untuk Section Proyek)
+   ========================================================================== */
+.web-card-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 0 20px; /* Memberikan space di kanan-kiri layar HP */
+}
+
+.elegant-card {
+    background: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+}
+
+.elegant-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    border-color: #dee2e6;
+}
+
+.elegant-card-body {
+    padding: 20px;
+    text-align: left; /* Khusus isi kartu tetap rata kiri agar estetik */
+}
+
+.card-tag {
+    display: inline-block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #007bff;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.elegant-card-title {
+    font-size: 19px;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+    text-align: left;
+}
+
+.elegant-card-text {
+    font-size: 14px;
+    color: #6c757d;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    padding: 0;
+    text-align: left;
+}
+
+.elegant-card-btn {
+    display: inline-block;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.elegant-card-btn .arrow { display: inline-block; transition: transform 0.2s ease; margin-left: 5px; }
+.elegant-card-btn:hover .arrow { transform: translateX(5px); }
+
+/* List Untuk Visi & Misi di Halaman About */
+.about-vision ul {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 0 20px;
+    list-style: none;
+}
+
+.about-vision li {
+    font-size: 17px;
+    font-weight: 600;
+    color: #007bff;
+    margin-top: 25px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.about-vision p {
+    font-size: 14px;
+    color: #495057;
+    margin-top: 5px;
+}
+
+/* ==========================================================================
+   8. TOMBOL LINK SOSIAL MEDIA (Halaman Kontak)
+   ========================================================================== */
+.btn-link {
+    display: block;
+    width: 100%; /* Tombol melebar penuh sesuai kontainer di HP */
+    max-width: 320px; /* Membatasi lebar maksimal di layar besar */
+    margin: 12px auto;
+    padding: 12px 15px;
+    border: 1px solid #007bff;
+    color: #007bff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-link:hover {
+    background: #007bff;
+    color: #ffffff;
+}
+
+.jam-respons {
+    margin-top: 10px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* ==========================================================================
+   9. FOOTER (Rata Tengah Sempurna)
+   ========================================================================== */
+footer {
+    background: cadetblue;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: snow;
+    margin: 0;
+    text-align: center;
+}
+
+/* ==========================================================================
+   10. MEDIA QUERIES (Sihir CSS Khusus Layar HP / Di bawah 576px)
+   ========================================================================== */
+@media (max-width: 576px) {
+    .hero {
+        padding: 40px 15px; /* Memperkecil ruang kosong hero di HP */
+    }
+
+    .hero h1 {
+        font-size: 26px; /* Mengecilkan teks judul utama agar tidak patah berantakan */
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    h1 { font-size: 24px; margin-top: 30px; }
+    h2 { font-size: 22px; margin-top: 30px; }
+    h3 { font-size: 18px; margin-top: 30px; }
+
+    p {
+        font-size: 14px; /* Ukuran teks paragraf standar HP */
+        line-height: 1.6;
+    }
+
+    nav {
+        padding: 12px 10px;
+    }
+
+    nav a {
+        padding: 6px 10px; /* Mengecilkan ukuran tombol menu agar pas berdampingan */
+        font-size: 13px;
+    }
+
+    .elegant-card-body {
+        padding: 20px 15px; /* Mengurangi padding dalam kartu proyek di HP */
+    }
+}
